@@ -10,7 +10,7 @@
 
 [![Results](https://img.shields.io/badge/Results-3F51B5?style=for-the-badge&logo=bar-chart&logoColor=white)](Results-and-Applications)
 [![Architecture](https://img.shields.io/badge/Architecture-009688?style=for-the-badge&logo=server&logoColor=white)](Architecture)
-[![Conclusion](https://img.shields.io/badge/Conclusion-795548?style=for-the-badge&logo=book&logoColor=white)](Conclusion-and-Future-Scope)
+[![Conclusion](https://img.shields.io/badge/Conclusion-795548?style=for-the-badge&logo=book&logoColor=white)](Conclusion)
 [![Contact](https://img.shields.io/badge/Contact-9C27B0?style=for-the-badge&logo=gmail&logoColor=white)](Contact)
 [![License](https://img.shields.io/badge/License-MIT-informational?style=for-the-badge&logo=open-source-initiative&logoColor=white)](License)
 
