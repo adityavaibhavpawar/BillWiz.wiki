@@ -1,12 +1,14 @@
-# 🚀 Key Features
+# 🚀 Features
 
-- 🔐 **User Authentication** – Secure login system
-- 📊 **Dashboard** – Sales, stock, and revenue overview
-- 🧾 **Sales Management** – For registered and walk-in customers
-- 📦 **Stock Import** – Add new/existing product inventory
-- 🗃️ **Inventory Management** – Track and update product details
-- 🧮 **Invoice Handling** – Generate and reprint invoices
-- 🔁 **Returns** – Manage product return transactions
-- 🧾 **Quotations** – Create pre-sale quotes for customers
-- 👥 **Customer Management** – Track purchases and dues
-- 📈 **Reports** – Daily, weekly, monthly, and yearly
+- **User Login**: Secure user authentication.
+- **Dashboard**: Overview of sales, stock, and customer data.
+- **Sales to Registered & Other Customers**: Handle transactions for both known and walk-in clients.
+- **Import Stock**: Add new and existing items with ease.
+- **Inventory Management**: View and manipulate item stock levels, pricing, and categories.
+- **Invoice Management**: 
+  - Generate, print, and reprint invoices
+  - Includes **QR code-based payment integration** for UPI and mobile apps
+- **Product Returns**: Easily manage returned items and update stock and invoices.
+- **Quotation Generator**: Create and print quotations for customers before actual billing.
+- **Customer Tracking**: Track customer history, outstanding payments, and purchase trends.
+- **Reports**: Generate weekly, monthly, and yearly reports for sales, inwards, and inventory.
